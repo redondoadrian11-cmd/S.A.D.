@@ -1,3 +1,5 @@
+Práctica 2 (v2) · Pasarela de acceso con OpenVPN y Easy-RSA
+-
 # Parte 0 · La red del laboratorio
 
 ## 0.1 Adaptadores en VirtualBox
